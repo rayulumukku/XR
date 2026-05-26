@@ -3,8 +3,8 @@ import { motion } from 'framer-motion';
 
 export default function Philosophy() {
   return (
-    <section className="py-32 px-6 md:px-16 max-w-7xl mx-auto z-10 relative overflow-hidden" id="philosophy">
-      <div className="border-t border-white/10 pt-16">
+    <section className="pt-16 pb-4 px-6 md:px-16 max-w-7xl mx-auto z-10 relative overflow-hidden" id="philosophy">
+      <div className="border-t border-white/10 pt-10">
         <div className="grid md:grid-cols-3 gap-16 md:gap-8">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}

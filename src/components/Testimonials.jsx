@@ -3,13 +3,13 @@ import { motion } from 'framer-motion';
 
 export default function Testimonials() {
   return (
-    <section className="py-24 px-6 md:px-16 max-w-7xl mx-auto z-10 relative" id="testimonials">
-      <div className="border-t border-white/10 pt-16">
+    <section className="py-12 px-6 md:px-16 max-w-7xl mx-auto z-10 relative" id="testimonials">
+      <div className="border-t border-white/10 pt-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="mb-16"
+          className="mb-10"
         >
           <h2 className="text-sm uppercase tracking-[0.2em] text-white/50 mb-3">Client Success</h2>
           <p className="text-4xl md:text-6xl font-bold tracking-tighter">

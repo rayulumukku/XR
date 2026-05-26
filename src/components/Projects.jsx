@@ -3,13 +3,13 @@ import { motion } from 'framer-motion';
 
 export default function Projects() {
   return (
-    <section className="py-24 px-6 md:px-16 max-w-7xl mx-auto z-10 relative overflow-hidden" id="projects">
-      <div className="border-t border-white/10 pt-16">
+    <section className="pt-0 pb-12 px-6 md:px-16 max-w-7xl mx-auto z-10 relative overflow-hidden" id="projects">
+      <div className="border-t border-white/10 pt-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
-          className="flex flex-col md:flex-row md:items-end justify-between mb-16"
+          className="flex flex-col md:flex-row md:items-end justify-between mb-10"
         >
           <div>
             <h2 className="text-sm uppercase tracking-[0.2em] text-white/50 mb-3">Selected Projects</h2>
