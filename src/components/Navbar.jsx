@@ -46,10 +46,10 @@ export default function Navbar({ onOpenContact }) {
 
         {/* Center: Navigation Links (Desktop) */}
         <div className="hidden md:flex items-center gap-8 text-sm font-medium tracking-wide">
-          {['Expertise', 'Projects', 'Philosophy', 'Process'].map((item) => (
+          {['Services', 'Projects', 'Philosophy', 'Process'].map((item) => (
             <a 
               key={item}
-              href={`#${item.toLowerCase()}`}
+              href={`#${item === 'Services' ? 'expertise' : item.toLowerCase()}`}
               className="text-white/80 hover:text-white transition-colors"
             >
               {item}
@@ -96,11 +96,11 @@ export default function Navbar({ onOpenContact }) {
               className="absolute top-[110%] left-0 right-0 bg-[#0c0c0d]/95 backdrop-blur-lg border border-white/10 rounded-2xl p-6 flex flex-col gap-6 md:hidden z-40 shadow-2xl"
             >
               <div className="flex flex-col gap-4 text-center">
-                {['Expertise', 'Projects', 'Philosophy', 'Process'].map((item) => (
+                {['Services', 'Projects', 'Philosophy', 'Process'].map((item) => (
                   <a 
                     key={item}
-                    href={`#${item.toLowerCase()}`}
-                    onClick={(e) => handleMobileLinkClick(e, item.toLowerCase())}
+                    href={`#${item === 'Services' ? 'expertise' : item.toLowerCase()}`}
+                    onClick={(e) => handleMobileLinkClick(e, item === 'Services' ? 'expertise' : item.toLowerCase())}
                     className="text-white/70 hover:text-white text-base py-2 border-b border-white/5 transition-colors font-medium"
                   >
                     {item}
